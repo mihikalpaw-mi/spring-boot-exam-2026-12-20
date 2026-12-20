@@ -15,7 +15,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
-@RequestMapping(EndpointConstants.V1 + "/buses")
+@RequestMapping(EndpointConstants.V1 + EndpointConstants.BUSES)
 public interface IBusController {
 
     @PostMapping

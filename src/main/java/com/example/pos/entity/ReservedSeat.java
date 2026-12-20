@@ -8,6 +8,7 @@ import lombok.NoArgsConstructor;
 import lombok.Setter;
 
 
+import java.time.LocalDate;
 import java.time.LocalDateTime;
 
 @Entity
@@ -30,7 +31,7 @@ public class ReservedSeat {
     private Long busId;
 
     @Column(name="travel_date",nullable=false)
-    private LocalDateTime travelDate;
+    private LocalDate travelDate;
 
     @Column(name="seat_number",nullable=false)
     private Integer seatNumber;

@@ -44,7 +44,7 @@ public class Reservation {
     private ReservationStatus reservationStatus;
 
     @Column( name = "reserved_at")
-    private LocalDateTime reserved_at ;
+    private LocalDateTime reservedAt ;
 
     @Column(name = "expires_at")
     private LocalDateTime expiresAt ;
